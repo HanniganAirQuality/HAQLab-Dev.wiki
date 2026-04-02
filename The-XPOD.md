@@ -6,7 +6,6 @@
 ## Firmware
 * [Central XPOD Code](https://github.com/HanniganAirQuality/XPOD)
 * [Wireless XPOD (Crosstalk)](https://github.com/HanniganAirQuality/XPOD-Wireless-Updates)
-     * Please check in with Dev Team before using this code 
 
 # Resources
 * [XPOD V4.0 Datasheet](https://github.com/HanniganAirQuality/HAQLab-Dev/blob/main/PDFs/XPOD_V4.0_DS.pdf) 
