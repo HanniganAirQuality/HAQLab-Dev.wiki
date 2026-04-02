@@ -1,4 +1,5 @@
-# POD Generation Distinctions
+# Monitor Language
+## POD Generation Distinctions
 * LPOD: An air quality monitoring package that was developed primarily for the Simi Valley Landfill in LA. 
      * This POD is the only one with cellular comms/internet access
      * It’s also the only POD that runs on a Particle microcontroller 
@@ -13,7 +14,7 @@
      * These are the only PODs without a PCB
 * UPOD: An air quality monitoring package that was built for our Uganda monitoring program, designed by Nick Masson (who still helps us out on a volunteer basis).
      * This is the oldest POD & it has been ‘retired’ for the most part
-# POD Fleet Distinctions
+## POD Fleet Distinctions
 * [__]POD: Any other name of a POD, like “APOD”, “JPOD”, “MPOD” is either an LPOD or an XPOD that is being used by a certain graduate student with that same initial (most of the time).
      * On the Dev Team, we only use this notation when we’re talking to researchers, when we need to know whose monitor set we’re discussing, or what color the POD case would be. 
      * Example of when this notation is helpful: Evan asks me for PODD7, and since multiple PODs have this numbering system, I follow up to ask if that is OPODD7, MPODD7 or SPODD7? 
