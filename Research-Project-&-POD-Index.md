@@ -1,6 +1,4 @@
-# Research Project & POD Index 
-
-## Active Project Links & Logs
+# Active Project Links & Logs
 <table>
   <tr>
     <td valign="middle"><img src="https://github.com/HanniganAirQuality/HAQLab-Dev/blob/main/Photos/SLC%20ASPIRE%20Project%20Badge.png" alt="SLC ASPIRE Project Badge" width="300"></td>
