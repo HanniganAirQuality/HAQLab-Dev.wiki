@@ -38,6 +38,7 @@
 # Requirements for README
 You must always include the following sections!
 ## Update Tracker
+Add a new row to the table every time an update is made, name the version with an accurate summary name
 ``` md
 # Update Tracker
 Thanks to Izzy for this suggestion! Here we will be tracking each version of the firmware.
