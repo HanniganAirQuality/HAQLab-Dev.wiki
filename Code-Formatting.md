@@ -41,7 +41,7 @@ The following is our new procedure:
 2. **Update the header file any time you publish a version update.** This will make sure that  researchers are able to tell the formatting of the TXT files will be based on the version that they’ve uploaded to their PODs. 
 3. **Update the title block in all .ino, .h & .cpp files when you make ANY changes.** The templates for this are included in the section above 
 
-<p align="center"><img src="https://github.com/HanniganAirQuality/HAQLab-Dev/blob/main/Photos/ArduinoStandardProcedure.png" width="600">
+<p align="center"><img src="https://github.com/HanniganAirQuality/HAQLab-Dev/blob/main/Photos/File-Naming.png" width="600">
 
 # Requirements for README
 You must always include the following sections!
