@@ -35,9 +35,9 @@
  * ******************************************************************************/
 ```
 # Before Uploading POD Firmware
-<img align="left" width="600" src="https://github.com/HanniganAirQuality/HAQLab-Dev/blob/main/Photos/File-Naming.png">
+This is something that has caused incredible difficulties for me while we’ve seen such frequent turnover. It makes it easy to lose track of important components, it makes it nearly impossible to have version control, removes any citations and doesn’t document the author of firmware (makes it hard to ask for help).
 
-This is something that has caused incredible difficulties for me while we’ve seen such frequent turnover. It makes it easy to lose track of important components, it makes it nearly impossible to have version control, removes any citations and doesn’t document the author of firmware (makes it hard to ask for help). Please:
+<img align="left" width="600" src="https://github.com/HanniganAirQuality/HAQLab-Dev/blob/main/Photos/File-Naming.png">
 
 **Rename .ino file with version number (NOT JUST THE FOLDER)** because otherwise, having multiple saves becomes chaotic very quickly. This also is for the sake of the researchers’ logs for later data analysis.
 
