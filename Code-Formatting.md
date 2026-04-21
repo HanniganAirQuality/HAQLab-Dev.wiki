@@ -34,3 +34,17 @@
  *          {Logged change #2}
  * ******************************************************************************/
 ```
+
+# Requirements for README
+You must always include the following sections!
+## Update Tracker
+``` md
+# Update Tracker
+Thanks to Izzy for this suggestion! Here we will be tracking each version of the firmware.
+| Version       | "Named" Ver.   | Pilot         | Date               | Description & Purpose                		|
+| ------------- | -------------- | ------------- | -------------      | ----------------------------------------------- |
+| Vx.x.x     	| Initial Upload | NAME          | DATE               | Moving documents to central git		     	|
+```
+## Feature Request
+All that's required here is a list of the features we have heard requested from users. You don't have to write anything, just include the section!
+
