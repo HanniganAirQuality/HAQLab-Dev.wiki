@@ -1,5 +1,5 @@
 # Standardized Code Headers
-## Main Script Header (i.e., node.cpp files)
+## Main Script Header 
 ```cpp
 /******************************************************************************* 
  * @project {Overall project} 
@@ -19,7 +19,7 @@
  * ******************************************************************************/
 ```
 
-## Secondary Script Header (i.e., .h files)
+## Secondary Header
 ```cpp
 /*******************************************************************************
  * @file    {File name}
