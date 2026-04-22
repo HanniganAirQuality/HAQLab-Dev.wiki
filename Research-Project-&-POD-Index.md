@@ -4,7 +4,7 @@
 <br> Researcher: MiKyla Harjamaki</p>
 <p> Monitor(s): XPOD, MiniPOD, Boron404x
 <br> Hardware: XPOD V6M+, MiniPOD V3.0, Crosstalk B404x
-<br> Firmware: X 5W.1.1, Mini V3W.5.0, Crosstalk V1.0.0 </p>
+<br> Firmware: X 5W.1.1, Mini V3W.5.0, Crosstalk V2.0.0 </p>
 
 <p> Repository Links: <ul>
 <li> <a href="https://github.com/HanniganAirQuality/XPOD-Wireless-Updates"> XPOD-Wireless-Updates</a> (X Firmware),
