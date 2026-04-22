@@ -1,5 +1,5 @@
-# Project-Based Learning Programs
-<h2> Air Quality InQuiry (AQIQ) <\h2>
+<h1> Project-Based Learning Programs </h1>
+<h2> Air Quality InQuiry (AQIQ) </h2>
 <p> This is a section of PBL that specifically focuses on Air Quality, these use YPODs to allow students a chance to conduct their own air quality related project. </p>
 
 <p> Monitor(s): YPOD 
@@ -13,7 +13,7 @@
 </ul>
 </p>
 
-<h2> Soil Quality InQuiry (SQIQ) <\h2>
+<h2> Soil Quality InQuiry (SQIQ) </h2>
 <p> This is a section of PBL that specifically focuses on Soil Quality, this program uses SPODs to allow students to conduct soil quality related projects. This program is much newer, it has only run since 2023, and the PODs have only been working since Spring of 2024. </p> 
 
 <p> Monitor(s): SPOD
