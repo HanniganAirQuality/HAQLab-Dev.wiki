@@ -37,3 +37,15 @@
 <li> <a href="https://github.com/HanniganAirQuality/LPOD"> LPOD</a> (Firmware)
 </ul>
 </p>
+
+<h2> Pivot Cookstove Emissions Testing </h2>
+<p> Project Status: Active
+<br> Researcher: Pete Reeves </p>
+<p> Monitor(s): XPOD
+<br> Hardware: XPOD V4.0
+<br> Firmware: X V3.?.? </p>
+
+<p> Repository Links: <ul>
+<li> <a href="github.com/HanniganAirQuality/XPOD"> XPOD</a> (Firmware),
+</ul>
+</p>
