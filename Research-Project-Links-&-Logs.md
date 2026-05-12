@@ -14,7 +14,7 @@
 </ul>
 </p>
 
-<h2> Simi Valley Landfill </h2>
+<h2> Methane Emissions at Landfills </h2>
 <p> Project Status: Active
 <br> Researcher: Gabriela Cortes</p>
 <p> Monitor(s): LPOD 
