@@ -34,6 +34,40 @@
  *          {Logged change #2}
  * ******************************************************************************/
 ```
+
+## POD_HeaderLog.yaml Header
+``` yaml
+# ==============================================================================
+# {POD} Header Log
+# ==============================================================================
+# description: This document logs header changes across versions for certain monitors
+# author: {NAME}
+# date: {DATE}
+# ==============================================================================
+# STRUCTURE NOTES:
+#   Each version entry contains:
+#     - date:         when this version was introduced
+#     - changelog:    what changed from the previous version
+#     - SD_fileinfo:  SD file naming convention & type (.TXT or .CSV)
+#     - SD:           column definitions for SD-logged columns (write order preserved)
+#     - Cell:         (wireless only) column definitions for cellular-published columns (write order preserved)
+#     - Serial:       (YPOD only) tells us order of Serial-printed dataset
+#
+#   Each header has:
+#     - unit:        (required) physical or encoded unit of the value
+#     - dtype:       (required) C/embedded data type as logged by firmware
+#     - format:      (optional) format string, used where encoding is non-obvious
+#     - sensor:      (optional) sensor IC that produced the reading
+#     - adc:         (optional) ADC used for digitization, if applicable
+#     - adc_mode:    (optional) single-ended or differential with channel notation
+#     - description: (optional) plain-language notes for analysts and developers
+#
+#   Naming convention:
+#     - Full words preferred over abbreviations (Temperature not T, Pressure not P)
+#     - Sensor-prefixed where multiple sensors report the same measurand (MiCS2611_Ozone, MQ131_Ozone)
+#     - Casing: PascalCase for compound names, sensor model names preserved as-is
+# ==============================================================================
+```
 # Before Uploading POD Firmware
 This is something that has caused incredible difficulties for me while we’ve seen such frequent turnover. It makes it easy to lose track of important components, it makes it nearly impossible to have version control, removes any citations and doesn’t document the author of firmware (makes it hard to ask for help).
 1. **Rename .ino file with version number (NOT JUST THE FOLDER)** because otherwise, having multiple saves becomes chaotic very quickly. This also is for the sake of the researchers’ logs for later data analysis.
@@ -53,3 +87,14 @@ Thanks to Izzy for this suggestion! Here we will be tracking each version of the
 ## Feature Request
 All that's required here is a list of the features we have heard requested from users. You don't have to write anything, just include the section!
 
+# POD_HeaderLog.yaml Metadata
+For copy-pasting, this is generally how our version numbering would start out:
+``` yaml
+POD_Vx_x_x:
+  date: YYYY-MM-dd
+  changelog: Logged firmware changes 
+    How headers changed to this version (or not)
+  SD_fileinfo:  
+    FileName: PODID_YYYY_MM_dd #this is our most common format
+    FileType: .CSV #or .TXT, please specify
+```
