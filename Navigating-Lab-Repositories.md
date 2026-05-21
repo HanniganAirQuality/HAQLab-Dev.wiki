@@ -1,26 +1,3 @@
-# Logistics & Documentation
-| Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
-| ------------- | ---------  | -------------- | ------------- |-------------                                                             | 
-| HAQLab-Dev        | Public     | PDF & PNG            | https://github.com/HanniganAirQuality/HAQLab-Dev | PNG's & PDF's for documentation |
-| HAQLab-Dev.wiki        | Public     | Markdown & HTML            | https://github.com/HanniganAirQuality/HAQLab-Dev.wiki | Wiki page for better documentation! |
-
-# Data Analysis
-## Embedded Data Analysis
-| Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
-| ------------- | ---------  | -------------- | ------------- |-------------                                                             | 
-| YPOD-Calibration        | Private     | Jupyter Notebook            | https://github.com/HanniganAirQuality/YPOD-Calibration | Embedded calibration firmware for the YPOD monitor fleet |
-
-## Researcher Code for Data Analysis
-| Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
-| ------------- | ---------  | -------------- | ------------- |-------------                                                             | 
-| M00_DataAnalysis        | Private     |             | https://github.com/HanniganAirQuality/M00_DataAnalysis | Large dataset calibration & visualization code |
-
-# Live Visualization
-| Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
-| ------------- | ---------  | -------------- | ------------- |-------------                                                             | 
-| YPOD_LiveDataViz        | Public     | MATLAB            | https://github.com/HanniganAirQuality/YPOD_LiveDataViz | Live visualization for the YPOD |
-| FireIQ_DualViz        | Private     | MATLAB            | https://github.com/HanniganAirQuality/FireIQ_DualViz | Live visualization for 2x YPOD's for comparative metrics |
-
 # POD & Monitor Firmware
 | Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
 | ------------- | ---------  | -------------- | ------------- |-------------                                                             | 
@@ -50,3 +27,26 @@
 | ------------- | ---------  | -------------- | ------------- |-------------                                                             | 
 | RalphE_Controller        | Public     | Python            | https://github.com/HanniganAirQuality/RalphE_Controller |  |
 | RalphE_src        | Public     | Python            | https://github.com/HanniganAirQuality/RalphE_src |  |
+
+# Data Analysis
+## Embedded Data Analysis
+| Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
+| ------------- | ---------  | -------------- | ------------- |-------------                                                             | 
+| YPOD-Calibration        | Private     | Jupyter Notebook            | https://github.com/HanniganAirQuality/YPOD-Calibration | Embedded calibration firmware for the YPOD monitor fleet |
+
+## Researcher Code for Data Analysis
+| Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
+| ------------- | ---------  | -------------- | ------------- |-------------                                                             | 
+| M00_DataAnalysis        | Private     |             | https://github.com/HanniganAirQuality/M00_DataAnalysis | Large dataset calibration & visualization code |
+
+# Live Visualization
+| Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
+| ------------- | ---------  | -------------- | ------------- |-------------                                                             | 
+| YPOD_LiveDataViz        | Public     | MATLAB            | https://github.com/HanniganAirQuality/YPOD_LiveDataViz | Live visualization for the YPOD |
+| FireIQ_DualViz        | Private     | MATLAB            | https://github.com/HanniganAirQuality/FireIQ_DualViz | Live visualization for 2x YPOD's for comparative metrics |
+
+# Logistics & Documentation
+| Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
+| ------------- | ---------  | -------------- | ------------- |-------------                                                             | 
+| HAQLab-Dev        | Public     | PDF & PNG            | https://github.com/HanniganAirQuality/HAQLab-Dev | PNG's & PDF's for documentation |
+| HAQLab-Dev.wiki        | Public     | Markdown & HTML            | https://github.com/HanniganAirQuality/HAQLab-Dev.wiki | Wiki page for better documentation! |
