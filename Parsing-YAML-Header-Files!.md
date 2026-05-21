@@ -73,7 +73,7 @@ SPODD2_TXT = pd.concat(
 # Formats datetime as actual datetime variable, not just string
 SPODD2_TXT['DateTime'] = pd.to_datetime(SPODD2_TXT['DateTime'])
 ```
-## Indexing File Variables 
+### Indexing File Variables 
 Here's an example of what it looks like to index to certain headers using this convention.
 
 ``` Python
