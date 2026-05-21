@@ -109,14 +109,13 @@ X_FileType_411 = X_Headers.XPOD_V4_1_1.SD_fileinfo.FileType;
 Grab_X322 = "*" + X_FileType_322;
 Grab_X411 = "*" + X_FileType_411;
 
-%%
 % Optional: Get Datetime Format
 X_FileName_322 = (X_Headers.XPOD_V3_2_2.SD_fileinfo.FileName)';
 X_FileName_411 = (X_Headers.XPOD_V4_1_1.SD_fileinfo.FileName)';
 % Optional: Get file naming conventions
 X_DateTime_322 = (X_Headers.XPOD_V3_2_2.SD.DateTime.format);
 X_DateTime_411 = (X_Headers.XPOD_V4_1_1.SD.DateTime.format);
-%%
+
 % Set folder path
 folder = "C:\Users\percy\Documents\Python\Testing-DataImport_PYTHON";
 
@@ -124,7 +123,6 @@ folder = "C:\Users\percy\Documents\Python\Testing-DataImport_PYTHON";
 all_TXT_files = dir(fullfile(folder, Grab_X322));
 all_CSV_files = dir(fullfile(folder, Grab_X411));
 
-%%
 % Import 4.1.1 (CSV) files
 SPODD2_CSV = table();
 for i = 1:length(all_CSV_files)
@@ -135,7 +133,7 @@ for i = 1:length(all_CSV_files)
 end
 
 SPODD2_CSV.Properties.VariableNames = X_Header_411;
-%%
+
 % Import 3.2.2 (TXT) files
 SPODD2_TXT = table();
 for i = 1:length(all_TXT_files)
