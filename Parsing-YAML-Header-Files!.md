@@ -77,12 +77,9 @@ SPODD2_TXT['DateTime'] = pd.to_datetime(SPODD2_TXT['DateTime'])
 Here's an example of what it looks like to index to certain headers using this convention.
 
 ``` Python
-# Filter for data after 3pm on March 27, 2026
-mask = SPODD2_TXT['DateTime'] > '2026-03-27 15:00:00'
-
 plt.figure(figsize=(12,6))
-plt.plot(SPODD2_TXT[mask]['DateTime'], SPODD2_TXT[mask]['Fig1'], color='darkolivegreen')
-plt.plot(SPODD2_TXT[mask]['DateTime'], SPODD2_TXT[mask]['Fig2'], color='darkgreen')
+plt.plot(SPODD2_TXT['DateTime'], SPODD2_TXT['Fig1'], color='darkolivegreen')
+plt.plot(SPODD2_TXT['DateTime'], SPODD2_TXT['Fig2'], color='darkgreen')
 plt.xlabel('Date/Time')
 plt.ylabel('Fig')
 plt.grid(True)
