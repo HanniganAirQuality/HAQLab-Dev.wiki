@@ -87,3 +87,63 @@ plt.xticks(rotation=45)
 plt.tight_layout()
 plt.show()
 ```
+## MATLAB
+### Required Add-Ons 
+You will need MATLAB's YAML library. This is a link to the MATLAB File Exchange (https://www.mathworks.com/matlabcentral/fileexchange/106765-yaml/), but I would install it using "Add-Ons". 
+
+### Example XPOD Data Import
+``` MATLAB
+% Load YAML file
+X_HeaderPath = "C:\Users\percy\Documents\Github\Collected YAMLs & MDs\XPOD_HeaderLog.yaml";
+X_Headers = yaml.loadFile(X_HeaderPath);
+
+% Extract relevant headers (YAML library returns structs)
+X_Header_322 = fieldnames(X_Headers.XPOD_V3_2_2.SD);
+X_Header_411 = fieldnames(X_Headers.XPOD_V4_1_1.SD);
+
+% Get file type metadata
+X_FileType_322 = X_Headers.XPOD_V3_2_2.SD_fileinfo.FileType;
+X_FileType_411 = X_Headers.XPOD_V4_1_1.SD_fileinfo.FileType;
+
+% Create glob patterns
+Grab_X322 = "*" + X_FileType_322;
+Grab_X411 = "*" + X_FileType_411;
+
+%%
+% Optional: Get Datetime Format
+X_FileName_322 = (X_Headers.XPOD_V3_2_2.SD_fileinfo.FileName)';
+X_FileName_411 = (X_Headers.XPOD_V4_1_1.SD_fileinfo.FileName)';
+% Optional: Get file naming conventions
+X_DateTime_322 = (X_Headers.XPOD_V3_2_2.SD.DateTime.format);
+X_DateTime_411 = (X_Headers.XPOD_V4_1_1.SD.DateTime.format);
+%%
+% Set folder path
+folder = "C:\Users\percy\Documents\Python\Testing-DataImport_PYTHON";
+
+% Get all matching files
+all_TXT_files = dir(fullfile(folder, Grab_X322));
+all_CSV_files = dir(fullfile(folder, Grab_X411));
+
+%%
+% Import 4.1.1 (CSV) files
+SPODD2_CSV = table();
+for i = 1:length(all_CSV_files)
+    filepath = fullfile(all_CSV_files(i).folder, all_CSV_files(i).name);
+    temp = readtable(filepath, 'FileType', 'text', 'Delimiter', ',', ...
+                     'ReadVariableNames', false);
+    SPODD2_CSV = [SPODD2_CSV; temp];
+end
+
+SPODD2_CSV.Properties.VariableNames = X_Header_411;
+%%
+% Import 3.2.2 (TXT) files
+SPODD2_TXT = table();
+for i = 1:length(all_TXT_files)
+    filepath = fullfile(all_TXT_files(i).folder, all_TXT_files(i).name);
+    temp = readtable(filepath, 'FileType', 'text', 'Delimiter', ',', ...
+                     'ReadVariableNames', false);
+    SPODD2_TXT = [SPODD2_TXT; temp];
+end
+
+SPODD2_TXT.Properties.VariableNames = X_Header_322;
+```
