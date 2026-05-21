@@ -22,12 +22,6 @@
 | XPOD-Wireless-Updates         | Private    | C++            | https://github.com/HanniganAirQuality/XPOD-Wireless-Updates | Low-cost research monitor for air quality in crosstalk config for XPOD |
 | MiniPOD-Wireless-Updates         | Private    | C++            | https://github.com/HanniganAirQuality/MiniPOD-Wireless-Updates | Low-cost research monitor for air quality in crosstalk config for MiniPOD |
 
-# RALPH-E
-| Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
-| ------------- | ---------  | -------------- | ------------- |-------------                                                             | 
-| RalphE_Controller        | Public     | Python            | https://github.com/HanniganAirQuality/RalphE_Controller |  |
-| RalphE_src        | Public     | Python            | https://github.com/HanniganAirQuality/RalphE_src |  |
-
 # Data Analysis
 ## Embedded Data Analysis
 | Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
@@ -44,6 +38,12 @@
 | ------------- | ---------  | -------------- | ------------- |-------------                                                             | 
 | YPOD_LiveDataViz        | Public     | MATLAB            | https://github.com/HanniganAirQuality/YPOD_LiveDataViz | Live visualization for the YPOD |
 | FireIQ_DualViz        | Private     | MATLAB            | https://github.com/HanniganAirQuality/FireIQ_DualViz | Live visualization for 2x YPOD's for comparative metrics |
+
+# RALPH-E
+| Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
+| ------------- | ---------  | -------------- | ------------- |-------------                                                             | 
+| RalphE_Controller        | Public     | Python            | https://github.com/HanniganAirQuality/RalphE_Controller |  |
+| RalphE_src        | Public     | Python            | https://github.com/HanniganAirQuality/RalphE_src |  |
 
 # Logistics & Documentation
 | Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
