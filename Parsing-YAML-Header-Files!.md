@@ -145,3 +145,73 @@ end
 
 SPODD2_TXT.Properties.VariableNames = X_Header_322;
 ```
+## R Studio (RGui)
+I am just learning R, so heads-up I have literally no clue if this is good workflow! Sorry if not!!
+### Recommended libraries
+``` R 
+library(yaml)
+library(dplyr)
+library(tidyr)
+```
+### Example XPOD Data Import
+``` R
+# Change the path address to where you've placed your YAML file!
+X_HeaderPath <- "C:/Users/percy/Documents/Github/Collected YAMLs & MDs/XPOD_HeaderLog.yaml"
+
+# Open header path & load file (yaml package handles safe loading by default)
+X_Headers <- read_yaml(X_HeaderPath)
+
+# Specify relevant headers used for renaming monitors' headers/column names
+X_Header_322 <- names(X_Headers$XPOD_V3_2_2$SD)
+X_Header_411 <- names(X_Headers$XPOD_V4_1_1$SD)
+
+# Metadata from versioning - optional, but tells us which filetype we are looking for
+X_FileType_322 <- X_Headers$XPOD_V3_2_2$SD_fileinfo$FileType
+X_FileType_411 <- X_Headers$XPOD_V4_1_1$SD_fileinfo$FileType
+
+# Allows us to pull all CSV or TXT files to import for each version
+Grab_X322 <- paste0("*", X_FileType_322)
+Grab_X411 <- paste0("*", X_FileType_411)
+
+# If you also need the naming convention for the file
+X_FileName_322 <- X_Headers$XPOD_V3_2_2$SD_fileinfo$FileName
+X_FileName_411 <- X_Headers$XPOD_V4_1_1$SD_fileinfo$FileName
+
+# Change the path address to where you've placed your data files!
+folder <- "C:/Users/percy/Documents/Python/Testing-DataImport_PYTHON"
+
+# Get list of all files matching each pattern
+all_CSV_files <- list.files(folder, pattern = Grab_X411, ignore.case = TRUE, full.names = TRUE)
+all_TXT_files <- list.files(folder, pattern = Grab_X322, ignore.case = TRUE, full.names = TRUE)
+
+# Import 4.1.1 files (CSV)
+n_411 = length(X_Header_411)
+SPODD2_CSV <- do.call(rbind, lapply(all_CSV_files, function(f) {
+	df <- read.csv(f, header = FALSE, sep = ",", fill = TRUE)
+	df <- df[, 1:n_411]
+	names(df) <- X_Header_411
+	df
+}))	
+
+# Import 3.2.2 files (TXT)
+n_322 = length(X_Header_322)
+SPODD2_TXT <- do.call(rbind, lapply(all_TXT_files, function(f) {
+	df <- read.csv(f, header = FALSE, sep = ",", fill = TRUE)
+	df <- df[, 1:n_322]
+	names(df) <- X_Header_322
+	df
+}))	
+
+# Fix DateTime Formatting!
+# Get formats from YAML
+X_DateTime_Format_411 <- X_Headers$XPOD_V4_1_1$SD$DateTime$format
+X_DateTime_Format_322 <- X_Headers$XPOD_V3_2_2$SD$DateTime$format
+
+# Convert Python format to R format (YYYY -> %Y, MM -> %m, etc.)
+X_DateTime_Format_411 <- gsub("YYYY", "%Y", gsub("MM", "%m", gsub("dd", "%d", gsub("hh", "%H", gsub("mm", "%M", gsub("ss", "%S", X_DateTime_Format_411))))))
+X_DateTime_Format_322 <- gsub("YYYY", "%Y", gsub("MM", "%m", gsub("dd", "%d", gsub("hh", "%H", gsub("mm", "%M", gsub("ss", "%S", X_DateTime_Format_322))))))
+
+# Now use them
+SPODD2_CSV$DateTime <- as.POSIXct(SPODD2_CSV$DateTime, format = X_DateTime_Format_411)
+SPODD2_TXT$DateTime <- as.POSIXct(SPODD2_TXT$DateTime, format = X_DateTime_Format_322)
+```
