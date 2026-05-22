@@ -46,12 +46,13 @@
 # ==============================================================================
 # STRUCTURE NOTES:
 #   Each version entry contains:
-#     - date:         when this version was introduced
-#     - changelog:    what changed from the previous version
-#     - SD_fileinfo:  SD file naming convention & type (.TXT or .CSV)
-#     - SD:           column definitions for SD-logged columns (write order preserved)
-#     - Cell:         (wireless only) column definitions for cellular-published columns (write order preserved)
-#     - Serial:       (YPOD only) tells us order of Serial-printed dataset
+#     - date:             when this version was introduced
+#     - changelog:        what changed from the previous version
+#     - microcontroller:  (LPOD only) went through different versions, although B404x was only ever deployed in field
+#     - SD_fileinfo:      SD file naming convention & type (.TXT or .CSV)
+#     - SD:               column definitions for SD-logged columns (write order preserved)
+#     - Cell:             (wireless only) column definitions for cellular-published columns (write order preserved)
+#     - Serial:           (YPOD only) tells us order of Serial-printed dataset
 #
 #   Each header has:
 #     - unit:        (required) physical or encoded unit of the value
