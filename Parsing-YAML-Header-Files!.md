@@ -98,23 +98,23 @@ X_HeaderPath = "C:\Users\percy\Documents\Github\Collected YAMLs & MDs\XPOD_Heade
 X_Headers = yaml.loadFile(X_HeaderPath);
 
 % Extract relevant headers (YAML library returns structs)
-X_Header_322 = fieldnames(X_Headers.XPOD_V3_2_2.SD);
-X_Header_411 = fieldnames(X_Headers.XPOD_V4_1_1.SD);
+X_Header_322 = fieldnames(X_Headers.X_Standard.XPOD_V3_2_2.SD);
+X_Header_411 = fieldnames(X_Headers.X_Standard.XPOD_V4_1_1.SD);
 
 % Get file type metadata
-X_FileType_322 = X_Headers.XPOD_V3_2_2.SD_fileinfo.FileType;
-X_FileType_411 = X_Headers.XPOD_V4_1_1.SD_fileinfo.FileType;
+X_FileType_322 = X_Headers.X_Standard.XPOD_V3_2_2.SD_fileinfo.FileType;
+X_FileType_411 = X_Headers.X_Standard.XPOD_V4_1_1.SD_fileinfo.FileType;
 
 % Create glob patterns
 Grab_X322 = "*" + X_FileType_322;
 Grab_X411 = "*" + X_FileType_411;
 
 % Optional: Get Datetime Format
-X_FileName_322 = (X_Headers.XPOD_V3_2_2.SD_fileinfo.FileName)';
-X_FileName_411 = (X_Headers.XPOD_V4_1_1.SD_fileinfo.FileName)';
+X_FileName_322 = (X_Headers.X_Standard.XPOD_V3_2_2.SD_fileinfo.FileName)';
+X_FileName_411 = (X_Headers.X_Standard.XPOD_V4_1_1.SD_fileinfo.FileName)';
 % Optional: Get file naming conventions
-X_DateTime_322 = (X_Headers.XPOD_V3_2_2.SD.DateTime.format);
-X_DateTime_411 = (X_Headers.XPOD_V4_1_1.SD.DateTime.format);
+X_DateTime_322 = (X_Headers.X_Standard.XPOD_V3_2_2.SD.DateTime.format);
+X_DateTime_411 = (X_Headers.X_Standard.XPOD_V4_1_1.SD.DateTime.format);
 
 % Set folder path
 folder = "C:\Users\percy\Documents\Python\Testing-DataImport_PYTHON";
@@ -162,20 +162,20 @@ X_HeaderPath <- "C:/Users/percy/Documents/Github/Collected YAMLs & MDs/XPOD_Head
 X_Headers <- read_yaml(X_HeaderPath)
 
 # Specify relevant headers used for renaming monitors' headers/column names
-X_Header_322 <- names(X_Headers$XPOD_V3_2_2$SD)
-X_Header_411 <- names(X_Headers$XPOD_V4_1_1$SD)
+X_Header_322 <- names(X_Headers$X_Standard$XPOD_V3_2_2$SD)
+X_Header_411 <- names(X_Headers$X_Standard$XPOD_V4_1_1$SD)
 
 # Metadata from versioning - optional, but tells us which filetype we are looking for
-X_FileType_322 <- X_Headers$XPOD_V3_2_2$SD_fileinfo$FileType
-X_FileType_411 <- X_Headers$XPOD_V4_1_1$SD_fileinfo$FileType
+X_FileType_322 <- X_Headers$X_Standard$XPOD_V3_2_2$SD_fileinfo$FileType
+X_FileType_411 <- X_Headers$X_Standard$XPOD_V4_1_1$SD_fileinfo$FileType
 
 # Allows us to pull all CSV or TXT files to import for each version
 Grab_X322 <- paste0("*", X_FileType_322)
 Grab_X411 <- paste0("*", X_FileType_411)
 
 # If you also need the naming convention for the file
-X_FileName_322 <- X_Headers$XPOD_V3_2_2$SD_fileinfo$FileName
-X_FileName_411 <- X_Headers$XPOD_V4_1_1$SD_fileinfo$FileName
+X_FileName_322 <- X_Headers$X_Standard$XPOD_V3_2_2$SD_fileinfo$FileName
+X_FileName_411 <- X_Headers$X_Standard$XPOD_V4_1_1$SD_fileinfo$FileName
 
 # Change the path address to where you've placed your data files!
 folder <- "C:/Users/percy/Documents/Python/Testing-DataImport_PYTHON"
@@ -204,8 +204,8 @@ SPODD2_TXT <- do.call(rbind, lapply(all_TXT_files, function(f) {
 
 # Fix DateTime Formatting!
 # Get formats from YAML
-X_DateTime_Format_411 <- X_Headers$XPOD_V4_1_1$SD$DateTime$format
-X_DateTime_Format_322 <- X_Headers$XPOD_V3_2_2$SD$DateTime$format
+X_DateTime_Format_411 <- X_Headers$X_Standard$XPOD_V4_1_1$SD$DateTime$format
+X_DateTime_Format_322 <- X_Headers$X_Standard$XPOD_V3_2_2$SD$DateTime$format
 
 # Convert Python format to R format (YYYY -> %Y, MM -> %m, etc.)
 X_DateTime_Format_411 <- gsub("YYYY", "%Y", gsub("MM", "%m", gsub("dd", "%d", gsub("hh", "%H", gsub("mm", "%M", gsub("ss", "%S", X_DateTime_Format_411))))))
