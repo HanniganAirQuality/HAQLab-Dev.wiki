@@ -1,6 +1,8 @@
 # YAML Header Files!
 All of our monitors now have a .YAML that tracks all header & metadata changes for all versions of the published firmware. There is nuance to parsing the dataset, and hopefully this will help!
 
+This means that we have intros to structure, but also code for Python (Jupyter Notebook), MATLAB & R Studio. Required libraries/extensions are included
+
 ## YAML Metadata
 Under each POD Version output, there will be the following metadata:
 ``` yaml
