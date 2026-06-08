@@ -32,6 +32,8 @@
 | Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
 | ------------- | ---------  | -------------- | ------------- |-------------                                                             | 
 | M00_DataAnalysis        | Private     |             | https://github.com/HanniganAirQuality/M00_DataAnalysis | Large dataset calibration & visualization code |
+| Caroline_MPC        | Public     | Python            | https://github.com/HanniganAirQuality/Caroline_MPC | Caroline's recreation of the "Main POD Code" completed in Python |
+| Chiara_DataAnalysis        | Private     | Jupyter Notebook            | https://github.com/HanniganAirQuality/Chiara_DataAnalysis | Chiara's data analysis scripts as complete under MiKyla's SLC project |
 
 # Live Visualization
 | Repo Name     |  Access?   | Code Language  | Links         | Description                                                              |
