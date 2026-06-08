@@ -1,5 +1,7 @@
 # Overview
-RALPH-E is a rover with an LPOD attached to perform spatially and temporally dense surface emissions monitoring. This wiki is based off of senior design team 19's [github.io](https://team19-haql.github.io/haql-rover/) page. This guide walks you through the hardware and software aspects of the rover.
+RALPH-E is a rover with an LPOD attached to perform spatially and temporally dense surface emissions monitoring. This wiki is based off of senior design team 19's [github.io](https://team19-haql.github.io/haql-rover/) page. This guide walks you through the hardware and software aspects of the rover.  
+
+The full RALPH-E wiki can be found in the RalphE-Doc Repository, [here](https://github.com/HanniganAirQuality/RalphE-Doc/wiki)
 
 # Hardware
 This section has information on the hardware involved from a software perspective.
