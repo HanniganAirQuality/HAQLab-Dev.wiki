@@ -9,5 +9,5 @@
 <p> Similar to the Discovery Kits, the AQ-IQ Kits are available for a rental fee of $10/week and you can contact the museum’s Education Office to learn more about availability or to schedule a rental. Please contact 303-492-1666 or <a href="museumed@colorado.edu">museum@colorado.edu</a> for more information. </p> 
 
 <p align="center"><img src="https://github.com/HanniganAirQuality/HAQLab-Dev/blob/main/Photos/YPOD_Labeled-Diagram.png" width="800">
-<p align="center"><img src="https://github.com/HanniganAirQuality/HAQLab-Dev/blob/main/Photos/research-13.jpg" width="800">
+<p align="center"><img src="https://github.com/HanniganAirQuality/HAQLab-Dev/blob/main/Photos/research-12.jpg" width="800">
 <p align="center"><img src="https://github.com/HanniganAirQuality/HAQLab-Dev/blob/main/Photos/research-46.jpg" width="800">
